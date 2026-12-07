@@ -1,11 +1,9 @@
 # Peramalan Time Series: International Airline Passengers (1949–1960)
 
-Repositori ini berisi pengerjaan **Tugas Individu Peramalan Time Series** untuk mata kuliah **Sains Manajemen (KOM)**, mencakup pemodelan dengan metode statistik klasik, SARIMA (Box-Jenkins), serta metode *soft computing* (MLP dan LSTM).
 
 ## Disusun Oleh
 * **Nama:** Diayu Nur Aini
 * **NIM:** 24/537751/PA/22792
-* **Program Studi:** Ilmu Komputer, Departemen Ilmu Komputer dan Elektronika, FMIPA Universitas Gadjah Mada
 
 ---
 
